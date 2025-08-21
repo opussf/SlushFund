@@ -1,0 +1,29 @@
+## Title: SlushFund
+## Interface: @INTERFACE@
+## Notes: SlushFund (@VERSION@)
+## Notes-deDE: SlushFund (@VERSION@)
+## Notes-esES: SlushFund (@VERSION@)
+## Notes-esMX: SlushFund (@VERSION@)
+## Notes-frFR: SlushFund (@VERSION@)
+## Notes-ptBR: SlushFund (@VERSION@)
+## Notes-ruRU: SlushFund (@VERSION@)
+## Author: opussf
+## Version: @VERSION@
+## Description: Administer a slush fund to be used for discretionary spending.
+## Description-deDE: Verwaltung eines Fonds für Ermessensausgaben.
+## Description-esES: Administrar un fondo para gastos discrecionales.
+## Description-esMX: Administrar un fondo para gastos discrecionales.
+## Description-frFR: Administrer un fonds discrétionnaire destiné aux dépenses facultatives.
+## Description-ptBR: Administrar um fundo para gastos discricionários.
+## Description-ruRU: Управление фондом для использования на дискреционные расходы.
+## SavedVariables:
+
+localization_core.lua
+localization_de.lua
+localization_es.lua
+localization_fr.lua
+localization_pt.lua
+localization_ru.lua
+
+SlushFund.lua
+SlushFund.xml

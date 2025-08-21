@@ -1,4 +1,4 @@
-<project name="Rested" default="package">
+<project name="SlushFund" default="package">
 	<!-- version 7.1 -->
 
 	<tstamp/>
