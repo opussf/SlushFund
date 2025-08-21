@@ -9,13 +9,13 @@
 ## Notes-ruRU: SlushFund (@VERSION@)
 ## Author: opussf
 ## Version: @VERSION@
-## Description: Administer a slush fund to be used for discretionary spending.
-## Description-deDE: Verwaltung eines Fonds für Ermessensausgaben.
-## Description-esES: Administrar un fondo para gastos discrecionales.
-## Description-esMX: Administrar un fondo para gastos discrecionales.
-## Description-frFR: Administrer un fonds discrétionnaire destiné aux dépenses facultatives.
-## Description-ptBR: Administrar um fundo para gastos discricionários.
-## Description-ruRU: Управление фондом для использования на дискреционные расходы.
+## Description: Manage a slush fund for spending money
+## Description-deDE: Verwalte eine Kasse für deine freien Ausgaben.
+## Description-esES: Administra un fondo para tus gastos libres.
+## Description-esMX: Administra un fondo para tus gastos libres.
+## Description-frFR: Gérez une cagnotte pour vos dépenses libres.
+## Description-ptBR: Gerencie um fundo para seus gastos livres.
+## Description-ruRU: Управляйте запасом золота для свободных трат.
 ## SavedVariables:
 
 localization_core.lua
